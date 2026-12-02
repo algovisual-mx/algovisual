@@ -795,35 +795,3 @@
   .cs-matrix table { font-size: .85rem; }
   .cs-matrix th, .cs-matrix td { padding: 10px 6px; }
 }
-
-/* ---------- Interaction demo (looping, silent) ---------- */
-.cs-demo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 64px); align-items: center; margin-top: clamp(40px, 6vw, 72px); padding: clamp(20px, 3vw, 40px); background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius-lg); }
-.cs-demo--phone { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); justify-content: center; }
-.cs-demo__stage { display: flex; justify-content: center; }
-.cs-demo__screen { position: relative; width: 100%; overflow: hidden; background: #000; border: 1px solid var(--border-strong); border-radius: var(--radius-md); box-shadow: var(--shadow); }
-.cs-demo--phone .cs-demo__screen { max-width: 300px; border-radius: 36px; border-width: 6px; border-color: #1b1b1f; }
-.cs-demo__frame { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.4s var(--ease), transform 0.45s var(--ease); }
-.cs-demo__frame.is-on { opacity: 1; }
-.cs-demo__frame.is-pre { opacity: 0; transform: translateX(8%); transition: none; }
-.cs-demo__tap { position: absolute; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: rgba(var(--accent-rgb), 0.35); border: 2px solid var(--accent); opacity: 0; pointer-events: none; }
-.cs-demo__tap.is-go { animation: cs-tap 0.7s var(--ease) both; }
-@keyframes cs-tap { 0% { opacity: 0; transform: scale(0.4); } 25% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(1.5); } }
-.cs-demo__eyebrow { margin: 0 0 6px; font-size: 0.8125rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-muted); }
-.cs-demo__title { margin: 0 0 20px; font-size: clamp(1.25rem, 2.2vw, 1.625rem); line-height: 1.25; }
-.cs-demo__steps { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 8px; }
-.cs-demo__step { display: flex; align-items: center; gap: 12px; width: 100%; padding: 10px 14px; text-align: left; font: inherit; color: var(--fg-muted); background: transparent; border: 1px solid var(--border); border-radius: var(--radius-sm); cursor: pointer; transition: color 0.2s, border-color 0.2s, background 0.2s; }
-.cs-demo__step:hover { color: var(--fg); border-color: var(--border-strong); }
-.cs-demo__step.is-on { color: var(--fg); border-color: var(--accent); background: var(--accent-soft); }
-.cs-demo__step:focus-visible, .cs-demo__toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.cs-demo__n { flex: none; display: inline-grid; place-items: center; width: 24px; height: 24px; font-size: 0.8125rem; border: 1px solid currentColor; border-radius: 50%; }
-.cs-demo__toggle { padding: 8px 16px; font: inherit; font-size: 0.875rem; color: var(--fg); background: transparent; border: 1px solid var(--border-strong); border-radius: var(--radius-pill); cursor: pointer; }
-.cs-demo__toggle[hidden] { display: none; }
-.cs-demo__note { margin: 16px 0 0; font-size: 0.875rem; color: var(--fg-muted); }
-.cs-demo.is-static .cs-demo__frame, .cs-demo.is-static .cs-demo__step { transition: none; }
-@media (max-width: 760px) {
-  .cs-demo, .cs-demo--phone { grid-template-columns: 1fr; padding: 20px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .cs-demo__frame { transition: none; }
-  .cs-demo__tap { display: none; }
-}

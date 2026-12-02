@@ -105,91 +105,8 @@
       (s.status ? fact(ICON_STATUS, "Status", s.status) : "") +
       "</dl>" +
       figure(project.cover, project.title + " — final design", "", "cs-hero").replace(' loading="lazy"', "").replace(/<figcaption>.*?<\/figcaption>/, "") +
-      buildDemo(cs.demo) +
       "</div>"
     );
-  }
-
-  /* Interaction demo: the real screens, played in a loop with a tap marker.
-     Silent, pauses off screen, and never autoplays under prefers-reduced-motion
-     (the step buttons show each screen instead). Data: project.caseStudy.demo. */
-  function buildDemo(demo) {
-    if (!demo) return "";
-    var first = demo.steps[0];
-    var ratio = demo.width + " / " + demo.height;
-    return (
-      '<div class="cs-demo cs-demo--' + (demo.layout || "phone") + '" data-demo role="group" aria-label="' + demo.title.replace(/"/g, "&quot;") + '">' +
-      '<div class="cs-demo__stage"><div class="cs-demo__screen" style="aspect-ratio:' + ratio + '">' +
-      demo.steps.map(function (st, i) {
-        return '<img class="cs-demo__frame' + (i === 0 ? " is-on" : "") + '" data-enter="' + (st.enter || "fade") + '" src="' + st.src +
-          '" alt="' + (st.alt || st.label).replace(/"/g, "&quot;") + '"' + (i === 0 ? "" : ' loading="lazy" aria-hidden="true"') + ">";
-      }).join("") +
-      '<span class="cs-demo__tap" aria-hidden="true"></span></div></div>' +
-      '<div class="cs-demo__side">' +
-      '<p class="cs-demo__eyebrow">Interaction</p>' +
-      '<h3 class="cs-demo__title">' + demo.title + "</h3>" +
-      '<ol class="cs-demo__steps">' +
-      demo.steps.map(function (st, i) {
-        return '<li><button type="button" class="cs-demo__step' + (i === 0 ? " is-on" : "") + '" data-step="' + i + '"><span class="cs-demo__n">' + (i + 1) + "</span>" + st.label + "</button></li>";
-      }).join("") +
-      "</ol>" +
-      '<button type="button" class="cs-demo__toggle" data-toggle aria-pressed="false">Pause</button>' +
-      (demo.note ? '<p class="cs-demo__note">' + demo.note + "</p>" : "") +
-      "</div></div>"
-    );
-  }
-
-  function initDemos() {
-    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    [].slice.call(document.querySelectorAll("[data-demo]")).forEach(function (root) {
-      var data = findProject(getSlug() || PROJECTS[0].slug).caseStudy.demo;
-      var frames = [].slice.call(root.querySelectorAll(".cs-demo__frame"));
-      var btns = [].slice.call(root.querySelectorAll(".cs-demo__step"));
-      var tap = root.querySelector(".cs-demo__tap");
-      var toggle = root.querySelector("[data-toggle]");
-      var cur = 0, timers = [], playing = false, visible = false, userPaused = false;
-
-      function clear() { timers.forEach(clearTimeout); timers = []; }
-      function show(i, instant) {
-        var next = frames[i], prev = frames[cur];
-        if (i !== cur) {
-          if (!instant && next.getAttribute("data-enter") === "push") {
-            next.classList.add("is-pre"); void next.offsetWidth; next.classList.remove("is-pre");
-          }
-          prev.classList.remove("is-on"); prev.setAttribute("aria-hidden", "true");
-        }
-        next.classList.add("is-on"); next.removeAttribute("aria-hidden");
-        btns.forEach(function (b, k) { b.classList.toggle("is-on", k === i); });
-        cur = i;
-      }
-      function run(i) {
-        clear();
-        show(i);
-        var st = data.steps[i];
-        if (st.tap) {
-          timers.push(setTimeout(function () {
-            tap.style.left = st.tap.x + "%"; tap.style.top = st.tap.y + "%";
-            tap.classList.remove("is-go"); void tap.offsetWidth; tap.classList.add("is-go");
-          }, st.tapAt || 1000));
-        }
-        timers.push(setTimeout(function () { run((i + 1) % data.steps.length); }, st.hold || 2200));
-      }
-      function play() { if (reduce || playing || userPaused || !visible || document.hidden) return; playing = true; run(cur); toggle.textContent = "Pause"; toggle.setAttribute("aria-pressed", "false"); }
-      function pause() { clear(); playing = false; tap.classList.remove("is-go"); }
-
-      btns.forEach(function (b) {
-        b.addEventListener("click", function () { userPaused = true; pause(); show(+b.getAttribute("data-step"), true); toggle.textContent = "Play"; toggle.setAttribute("aria-pressed", "true"); });
-      });
-      if (reduce) { toggle.hidden = true; root.classList.add("is-static"); return; }
-      toggle.addEventListener("click", function () {
-        if (playing) { userPaused = true; pause(); toggle.textContent = "Play"; toggle.setAttribute("aria-pressed", "true"); }
-        else { userPaused = false; play(); }
-      });
-      if ("IntersectionObserver" in window) {
-        new IntersectionObserver(function (es) { visible = es[0].isIntersecting; visible ? play() : pause(); }, { threshold: 0.4 }).observe(root);
-      } else { visible = true; play(); }
-      document.addEventListener("visibilitychange", function () { document.hidden ? pause() : play(); });
-    });
   }
 
   function buildProblem(project, cs) {
@@ -479,7 +396,6 @@
 
     initCarousels();
     initLightbox();
-    initDemos();
     initScrollSpy();
     if (window.revealScan) window.revealScan();
   }

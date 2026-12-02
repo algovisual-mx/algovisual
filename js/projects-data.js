@@ -38,19 +38,6 @@ const PROJECTS = [
     gallery: [],
     caseStudy: {
       outcome: "One click for a single person was easy. Then we scaled it.",
-      demo: {
-        title: "Generate, review and publish a description",
-        layout: "wide", width: 979, height: 985,
-        note: "Built from the final screens, including the error and retry state. Silent loop.",
-        steps: [
-          { label: "Generate", src: "assets/demos/vc-1-empty.jpg", alt: "Review panel before generating, with the Generate button", tap: { x: 90.6, y: 14.4 }, tapAt: 1000, hold: 2200 },
-          { label: "Watch the progress", src: "assets/demos/vc-2-generating.jpg", alt: "Review panel while generating, showing 60%", enter: "fade", hold: 2000 },
-          { label: "If it fails, retry", src: "assets/demos/vc-3-error.jpg", alt: "Review panel with an error message and a Retry button", enter: "fade", tap: { x: 91.7, y: 14.4 }, tapAt: 1200, hold: 2400 },
-          { label: "Review the text and the Google preview", src: "assets/demos/vc-4-review.jpg", alt: "Review panel with the generated text, character counter and Google preview", enter: "fade", tap: { x: 79.7, y: 95.7 }, tapAt: 1500, hold: 2800 },
-          { label: "Approve", src: "assets/demos/vc-5-approved.jpg", alt: "Review panel with the message confirming the approval", enter: "fade", tap: { x: 91.2, y: 95.7 }, tapAt: 1200, hold: 2400 },
-          { label: "Publish", src: "assets/demos/vc-6-published.jpg", alt: "Review panel with the message confirming the publication", enter: "fade", hold: 2200 }
-        ]
-      },
       summary: {
         decision: "Three roles, not two: an owner who controls access, an admin who can run almost everything and an editor who does the day-to-day work, inside organizations that contain stores.",
         outcome: "9 of 10 testers switched stores without trouble. The product is in use by an SEO team, and 80% of its generated descriptions are approved without editing.",
@@ -310,16 +297,6 @@ const PROJECTS = [
     gallery: [],
     caseStudy: {
       outcome: "Hundreds of pages, extracted and organized without copy and paste.",
-      demo: {
-        title: "From link to finished documents",
-        layout: "wide", width: 1600, height: 900,
-        note: "Built from the final screens. Silent loop.",
-        steps: [
-          { label: "Paste links, choose where it goes", src: "assets/images/pageplucker-s-plucker.jpg?v=2", alt: "Plucker Tool with links pasted and Start Plucking ready", tap: { x: 59.7, y: 85.7 }, tapAt: 1200, hold: 2600 },
-          { label: "Watch progress, page by page", src: "assets/images/pageplucker-s-progress.jpg?v=2", alt: "Progress screen with the percentage of pages plucked", enter: "fade", hold: 2400 },
-          { label: "Open the finished documents", src: "assets/images/pageplucker-s-ready.jpg?v=2", alt: "Ready screen with the extracted documents", enter: "fade", hold: 2600 }
-        ]
-      },
       summary: {
         decision: "Design what comes out before how it goes in: project, folder and page everywhere, so hundreds of documents stay findable.",
         outcome: "10 of 10 people who tested it knew how to use it. In a stopwatch test on 3 links, a page took about an hour by hand and about 90 seconds in Page Plucker. An SEO team now extracts 1,200+ documents a day with it.",
@@ -524,16 +501,6 @@ const PROJECTS = [
     "gallery": [],
     "caseStudy": {
       "outcome": "Turning feedback from five audience groups into a clearer, more useful VinylMapper.",
-      "demo": {
-        "title": "Open the map, enter a store, follow it",
-        "layout": "phone", "width": 786, "height": 1704,
-        "note": "Built from the final screens. Silent loop.",
-        "steps": [
-          { "label": "Open the map", "src": "assets/demos/vm-1-map.jpg", "alt": "VinylMapper map with store pins", "tap": { "x": 56.7, "y": 36.7 }, "tapAt": 1100, "hold": 2300 },
-          { "label": "Enter a store", "src": "assets/demos/vm-3-store.jpg", "alt": "Store profile with the Follow button", "enter": "push", "tap": { "x": 22.6, "y": 48.5 }, "tapAt": 1200, "hold": 2500 },
-          { "label": "Follow it", "src": "assets/demos/vm-4-following.jpg", "alt": "Store profile showing Following", "enter": "fade", "hold": 2200 }
-        ]
-      },
       "summary": {
         "decision": "Make the map the front door and keep Create one tap away: finding stores is the one main thing, everything else is secondary.",
         "outcome": "8 of 10 interviewees could not find the map or the blogs menu in the original app. All 10 did in the redesigned prototype (directional). The redesign launches next.",
