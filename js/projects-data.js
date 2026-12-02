@@ -187,7 +187,7 @@ const PROJECTS = [
             images: [
               { src: "assets/images/visicart-flow-generate-1.jpg", fit: "contain" },
               { src: "assets/images/visicart-flow-generate-2.jpg", fit: "contain" },
-              { src: "assets/images/visicart-flow-settings-1.jpg", fit: "contain" },
+              { src: "assets/images/visicart-flow-settings-1.jpg?v=2", fit: "contain" },
               { src: "assets/images/visicart-flow-settings-2.jpg", fit: "contain" }
             ]
           },
@@ -283,12 +283,22 @@ const PROJECTS = [
     ],
     card: { role: "Product & design lead", type: "Content-extraction tool for SEO teams", result: "Replacing manual scraping with a workflow an SEO team actually uses" },
     excerpt: "A content-extraction tool that spares SEO teams the copy and paste of pulling a whole site into documents.",
-    showcase: "assets/images/pageplucker_case_cover.png",
+    showcase: "assets/images/pageplucker_case_cover.png?v=2",
     previewVideo: "assets/videos/Thumb_pageplucker.mp4", // looping muted preview shown in the home card instead of the image
     cover: "assets/images/pageplucker-header.jpeg",
     gallery: [],
     caseStudy: {
       outcome: "Hundreds of pages, extracted and organized without copy and paste.",
+      demo: {
+        title: "From link to finished documents",
+        layout: "wide", width: 1600, height: 900,
+        note: "Built from the final screens. Silent loop.",
+        steps: [
+          { label: "Paste links, choose where it goes", src: "assets/images/pageplucker-s-plucker.jpg?v=2", alt: "Plucker Tool with links pasted and Start Plucking ready", tap: { x: 59.7, y: 85.7 }, tapAt: 1200, hold: 2600 },
+          { label: "Watch progress, page by page", src: "assets/images/pageplucker-s-progress.jpg?v=2", alt: "Progress screen with the percentage of pages plucked", enter: "fade", hold: 2400 },
+          { label: "Open the finished documents", src: "assets/images/pageplucker-s-ready.jpg?v=2", alt: "Ready screen with the extracted documents", enter: "fade", hold: 2600 }
+        ]
+      },
       summary: {
         decision: "Design what comes out before how it goes in: project, folder and page everywhere, so hundreds of documents stay findable.",
         outcome: "10 of 10 people who tested it knew how to use it. In a stopwatch test on 3 links, a page took about an hour by hand and about 90 seconds in Page Plucker. An SEO team now extracts 1,200+ documents a day with it.",
@@ -385,9 +395,9 @@ const PROJECTS = [
             caption: "2. Setting up an extraction",
             text: "The Plucker Tool puts three numbered steps on a single screen. The person picks or creates the project and folder where the files will live, pastes any number of URLs, one per line, and chooses what to extract: text as a Google Doc, a Word file or a TXT, images and PDFs. A progress screen shows what the engine is doing, and when it finishes the results appear right away.",
             images: [
-              { src: "assets/images/pageplucker-s-plucker.jpg" },
-              { src: "assets/images/pageplucker-s-progress.jpg" },
-              { src: "assets/images/pageplucker-s-ready.jpg" }
+              { src: "assets/images/pageplucker-s-plucker.jpg?v=2" },
+              { src: "assets/images/pageplucker-s-progress.jpg?v=2" },
+              { src: "assets/images/pageplucker-s-ready.jpg?v=2" }
             ]
           },
           {
@@ -419,8 +429,9 @@ const PROJECTS = [
           },
           {
             caption: "6. A design system built for the product",
-            text: "Before the screens multiplied I built the component library: logo and icons, a purple base with an orange accent for actions, Montserrat and Red Hat Display for type, and components for navigation, document rows and cards, badges, buttons, inputs, progress and toasts. They come with their states (complete, incomplete, hover, disabled), list and grid variants, and mobile versions. Developers built from it, and new screens were assembled instead of drawn.",
+            text: "Before the screens multiplied I built the component library: logo and icons, a purple base with an orange accent for actions, Montserrat and Red Hat Display for type, and components for navigation, document rows and cards, badges, buttons, inputs, progress and toasts. They come with their states (complete, incomplete, hover, disabled), list and grid variants, and mobile versions. Developers built from it, and new screens were assembled instead of drawn. The document card, for example, is one component with a status property: default, hover and list, built with auto-layout.",
             images: [
+              { src: "assets/images/pageplucker-component.jpg", alt: "The document card component in Figma: default, hover and list variants, with the auto-layout, spacing and text style it is built with." },
               { src: "assets/images/pageplucker-ds-1.jpg" },
               { src: "assets/images/pageplucker-ds-2.jpg" },
               { src: "assets/images/pageplucker-ds-3.jpg" },
@@ -429,7 +440,7 @@ const PROJECTS = [
           },
           {
             caption: "7. Contrast check",
-            text: "I measured contrast on the Plucker Tool, the screen people use most. Text on white measures 4.5:1 to 21:1 and sidebar text on the purple 8:1 to 12.7:1, all above the WCAG AA minimum of 4.5:1. Two pairs fall short: the white label on the orange Start Plucking button measures 2.3:1, and the selected Google Doc chip 4.3:1. A dark label on the same orange would measure about 7:1.",
+            text: "I measured contrast on the Plucker Tool, the screen people use most. Text on white measures 4.5:1 to 21:1 and sidebar text on the purple 8:1 to 12.7:1, all above the WCAG AA minimum of 4.5:1. Two pairs fell short. The white label on the orange buttons (Start Plucking, Pluck more content) and the progress percentage measured 2.3:1, so I changed them to dark labels, which now measure 7.9:1. The selected Google Doc chip, at 4.3:1, is still below the minimum.",
             images: []
           }
         ]
@@ -492,6 +503,16 @@ const PROJECTS = [
     "gallery": [],
     "caseStudy": {
       "outcome": "Turning feedback from five audience groups into a clearer, more useful VinylMapper.",
+      "demo": {
+        "title": "Open the map, enter a store, follow it",
+        "layout": "phone", "width": 786, "height": 1704,
+        "note": "Built from the final screens. Silent loop.",
+        "steps": [
+          { "label": "Open the map", "src": "assets/demos/vm-1-map.jpg", "alt": "VinylMapper map with store pins", "tap": { "x": 56.7, "y": 36.7 }, "tapAt": 1100, "hold": 2300 },
+          { "label": "Enter a store", "src": "assets/demos/vm-3-store.jpg", "alt": "Store profile with the Follow button", "enter": "push", "tap": { "x": 22.6, "y": 48.5 }, "tapAt": 1200, "hold": 2500 },
+          { "label": "Follow it", "src": "assets/demos/vm-4-following.jpg", "alt": "Store profile showing Following", "enter": "fade", "hold": 2200 }
+        ]
+      },
       "summary": {
         "decision": "Make the map the front door and keep Create one tap away: finding stores is the one main thing, everything else is secondary.",
         "outcome": "8 of 10 interviewees could not find the map or the blogs menu in the original app. All 10 did in the redesigned prototype (directional). The redesign launches next.",
