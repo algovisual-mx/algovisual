@@ -500,7 +500,7 @@ const PROJECTS = [
     "cover": "assets/images/vinylmapper-header.jpg?v=3",
     "gallery": [],
     "caseStudy": {
-      "outcome": "Turning feedback from five audience groups into a clearer, more useful VinylMapper.",
+      "outcome": "They liked the vinyls, but got lost in the app navigation.",
       "summary": {
         "decision": "Make the map the front door and keep Create one tap away: finding stores is the one main thing, everything else is secondary.",
         "outcome": "8 of 10 interviewees could not find the map or the blogs menu in the original app. All 10 did in the redesigned prototype (directional). The redesign launches next.",
