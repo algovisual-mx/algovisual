@@ -160,6 +160,13 @@
   max-width: 56ch;
 }
 .cs-figure figcaption strong { color: var(--fg); font-weight: 600; }
+/* Small description under a screen (the label that used to be baked into the image) */
+.cs-shot figcaption {
+  margin-top: 8px;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  max-width: none;
+}
 .cs-figure__tag {
   position: absolute;
   top: 12px;

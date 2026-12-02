@@ -609,7 +609,7 @@ const PROJECTS = [
             "stack": true,
             "images": [
               {
-                "src": "assets/images/vk-before-after.jpg",
+                "src": "assets/images/vk-before-after.jpg?v=9", "caption": "8 of 10 could not find the map or the blogs menu · Now the map comes first",
                 "alt": "Before and after. The original app has a feed home, a map behind the Find tab and guides inside the More menu. The redesign opens on the map and shows the city guide on it."
               }
             ]
@@ -633,31 +633,31 @@ const PROJECTS = [
             "moreLabel": "P1 and P2 changes",
             "images": [
               {
-                "src": "assets/images/vk-s-nav.jpg"
+                "src": "assets/images/vk-s-nav.jpg?v=9", "caption": "P0 · Map first, city guides, suggest where needed, create from anywhere"
               },
               {
-                "src": "assets/images/vk-s-trust.jpg?v=2"
+                "src": "assets/images/vk-s-trust.jpg?v=9", "caption": "P0 · Labels, wording and trust"
               },
               {
-                "src": "assets/images/vk-s-profile.jpg?v=2"
+                "src": "assets/images/vk-s-profile.jpg?v=9", "caption": "P0 · Profile, settings and coins"
               },
               {
-                "src": "assets/images/vk-s-find.jpg"
+                "src": "assets/images/vk-s-find.jpg?v=9", "caption": "P1 · Filters, honest cards and want to visit"
               },
               {
-                "src": "assets/images/vk-s-owner.jpg?v=2"
+                "src": "assets/images/vk-s-owner.jpg?v=9", "caption": "P1 · Store owner tools"
               },
               {
-                "src": "assets/images/vk-s-reviews.jpg"
+                "src": "assets/images/vk-s-reviews.jpg?v=9", "caption": "P1 · Reviews and collectables"
               },
               {
-                "src": "assets/images/vk-s-records.jpg"
+                "src": "assets/images/vk-s-records.jpg?v=9", "caption": "P2 · Wantlist, record search, releases and hold"
               },
               {
-                "src": "assets/images/vk-s-social.jpg"
+                "src": "assets/images/vk-s-social.jpg?v=9", "caption": "P2 · Follow, groups and language"
               },
               {
-                "src": "assets/images/vk-s-first.jpg"
+                "src": "assets/images/vk-s-first.jpg?v=9", "caption": "P2 · A first run for collectors and owners"
               }
             ]
           },
@@ -868,10 +868,10 @@ const PROJECTS = [
             "text": "Sign-up now ends with a plan and a payment, not at the map. The welcome screen states the passes and how to pay, with an ES/EN switch. Sign-up accepts a foreign phone number, shows the password requirements and explains why it asks for location and camera. Login gets Google, Apple and Face ID. Plans have consistent prices, their own duration and a cost per day, and publish the extra charge. Payment takes cards, including foreign ones, Apple Pay, Google Pay and cash at OXXO. A short tutorial explains that the dock confirms the return.",
             "images": [
               {
-                "src": "assets/images/mibici-v2-join-1.jpg"
+                "src": "assets/images/mibici-v2-join-1.jpg?v=9", "caption": "Onboarding · sign-up · login"
               },
               {
-                "src": "assets/images/mibici-v2-join-2.jpg"
+                "src": "assets/images/mibici-v2-join-2.jpg?v=9", "caption": "Plans · payment · tutorial"
               }
             ]
           },
@@ -881,7 +881,7 @@ const PROJECTS = [
             "stack": true,
             "images": [
               {
-                "src": "assets/images/mibici-v2-find.jpg"
+                "src": "assets/images/mibici-v2-find.jpg?v=9", "caption": "Map · stations · station detail · unlock"
               }
             ]
           },
@@ -891,7 +891,7 @@ const PROJECTS = [
             "stack": true,
             "images": [
               {
-                "src": "assets/images/mibici-v2-ride.jpg"
+                "src": "assets/images/mibici-v2-ride.jpg?v=9", "caption": "Ride · 5-min warning · receipt · report"
               }
             ]
           },
@@ -900,10 +900,10 @@ const PROJECTS = [
             "text": "The account shows the right plan price and adds My trips, Payment methods, Invoicing, Language and Privacy, with account deletion inside it. My trips lists every ride with its receipt and the status of open reports. Invoicing handles tax data and automatic invoices, with a link to company plans. Help says what Emergency does, offers an optional trusted contact and a FAQ built from the riders’ questions. In the chat, the rider writes first and End chat becomes a secondary action.",
             "images": [
               {
-                "src": "assets/images/mibici-v2-account-1.jpg"
+                "src": "assets/images/mibici-v2-account-1.jpg?v=9", "caption": "Account · my trips · invoicing"
               },
               {
-                "src": "assets/images/mibici-v2-account-2.jpg"
+                "src": "assets/images/mibici-v2-account-2.jpg?v=9", "caption": "Help · chat"
               }
             ]
           },

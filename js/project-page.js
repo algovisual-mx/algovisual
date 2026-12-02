@@ -207,7 +207,7 @@
         var topic = it.caption.replace(/^\d+\.\s*/, "");
         function shot(im, k) {
           var alt = im.alt || topic + (n > 1 ? " (" + (k + 1) + " of " + n + ")" : "");
-          return figure(im.src, "", im.label || "", "cs-shot" + (im.fit === "contain" ? " is-contain" : ""), alt);
+          return figure(im.src, im.caption || "", im.label || "", "cs-shot" + (im.fit === "contain" ? " is-contain" : ""), alt);
         }
         return (
           '<div class="cs-solution">' +
