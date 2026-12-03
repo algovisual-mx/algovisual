@@ -202,6 +202,10 @@ input:focus-visible {
 .nav-wrap.is-scrolled {
   background: var(--bg);
   box-shadow: 0 1px 0 var(--border);
+  /* Once the bar is solid (over a flat background) the hover goes back to the grey pill;
+     the white one is only for the top of the page, over the coloured glow. */
+  --nav-hover: var(--bg-elev-2);
+  --nav-hover-shadow: none;
 }
 
 /* Home: the bar floats over the hero so its glow runs right to the top edge
