@@ -157,20 +157,20 @@ const PROJECTS = [
             caption: "1. Sign-up and login",
             text: "New users enter their email and confirm it with a six-digit code, or continue with Google. Returning users log in with a password, or choose \u201cI prefer a code\u201d. The code field has empty and filled states, and a way to send a new code if it doesn\u2019t arrive.",
             images: [
-              { src: "assets/images/visicart-flow-signup-1.jpg" },
-              { src: "assets/images/visicart-flow-signup-2.jpg" },
-              { src: "assets/images/visicart-flow-signup-3.jpg" },
-              { src: "assets/images/visicart-flow-signup-4.jpg" }
+              { src: "assets/images/visicart-flow-signup-1.jpg?v=10" },
+              { src: "assets/images/visicart-flow-signup-2.jpg?v=10" },
+              { src: "assets/images/visicart-flow-signup-3.jpg?v=10" },
+              { src: "assets/images/visicart-flow-signup-4.jpg?v=10" }
             ]
           },
           {
             caption: "2. Setting up an organization and connecting a store",
             text: "The setup explains what an organization is and asks for agreement to the terms. Then the owner names it, connects a Shopify store with its URL and an Admin API token, and invites teammates with a role and a store. The connection shows its progress while the store syncs, and each step can be skipped and finished later.",
             images: [
-              { src: "assets/images/visicart-flow-org-1.jpg" },
-              { src: "assets/images/visicart-flow-org-2.jpg" },
-              { src: "assets/images/visicart-flow-org-3.jpg" },
-              { src: "assets/images/visicart-flow-org-4.jpg" }
+              { src: "assets/images/visicart-flow-org-1.jpg?v=10" },
+              { src: "assets/images/visicart-flow-org-2.jpg?v=10" },
+              { src: "assets/images/visicart-flow-org-3.jpg?v=10" },
+              { src: "assets/images/visicart-flow-org-4.jpg?v=10" }
             ]
           },
           {
@@ -178,18 +178,18 @@ const PROJECTS = [
             text: "The owner picks a provider (Claude by Anthropic is recommended, OpenAI and Google are also available), follows a three-step guide to create an API key, then pastes it and chooses a model. The key is verified before it is saved, with clear verifying and error states, and the screen says that usage is billed to the provider account. A banner and a sidebar warning show until AI is connected, with a different version for editors, and the provider can be switched later from the organization settings.",
             stack: true,
             images: [
-              { src: "assets/images/visicart-flow-ai-1.jpg", fit: "contain" },
-              { src: "assets/images/visicart-flow-ai-2.jpg", fit: "contain" }
+              { src: "assets/images/visicart-flow-ai-1.jpg?v=10", fit: "contain" },
+              { src: "assets/images/visicart-flow-ai-2.jpg?v=10", fit: "contain" }
             ]
           },
           {
             caption: "4. Dashboard, collections and settings",
             text: "The dashboard counts the collections that were synced, generated, approved and published, and lists recent activity. The collections table filters by status (pending, generated, approved, published, rejected) and has one action per row. Sync store, Generate all and Publish approved handle the bulk work, with progress screens while they run. Each store also keeps its own brand voice, description length and meta description setting.",
             images: [
-              { src: "assets/images/visicart-flow-generate-1.jpg", fit: "contain" },
-              { src: "assets/images/visicart-flow-generate-2.jpg", fit: "contain" },
-              { src: "assets/images/visicart-flow-settings-1.jpg?v=2", fit: "contain" },
-              { src: "assets/images/visicart-flow-settings-2.jpg", fit: "contain" }
+              { src: "assets/images/visicart-flow-generate-1.jpg?v=10", fit: "contain" },
+              { src: "assets/images/visicart-flow-generate-2.jpg?v=10", fit: "contain" },
+              { src: "assets/images/visicart-flow-settings-1.jpg?v=10", fit: "contain" },
+              { src: "assets/images/visicart-flow-settings-2.jpg?v=10", fit: "contain" }
             ]
           },
           {
@@ -197,15 +197,15 @@ const PROJECTS = [
             text: "Inside each collection, the person adds keywords from Semrush or writes their own, sets the tone and length, and generates a title and meta description. A character counter and a Google search preview show how the result will look. Then they reject, approve or publish it, and a message confirms what happened.",
             stack: true,
             images: [
-              { src: "assets/images/visicart-flow-generate-3.jpg?v=2" }
+              { src: "assets/images/visicart-flow-generate-3.jpg?v=10" }
             ]
           },
           {
             caption: "6. Working with AI output",
             text: "The review panel keeps the AI\u2019s work visible and the person in control. A label, \u201cGenerated by Claude\u201d, says who wrote the text. Before generating, the person sets tone and length and adds keywords, from Semrush or typed in, so they steer the result before it exists. Until there is text, the panel says what to do, and Reject, Approve and Publish stay disabled, so there is nothing to approve or publish yet. Once there is text, the character counter (out of 160) and the Google preview show how it will look in search. Regenerate writes new text with AI. If generating fails, the panel shows an error message and a Retry button.",
             images: [
-              { src: "assets/demos/vc-4-review.jpg" },
-              { src: "assets/demos/vc-3-error.jpg" }
+              { src: "assets/demos/vc-4-review.jpg?v=10" },
+              { src: "assets/demos/vc-3-error.jpg?v=10" }
             ]
           },
           {
