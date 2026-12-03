@@ -237,11 +237,6 @@ const PROJECTS = [
             images: [
               { src: "assets/images/visicart-solution3.jpg" }
             ]
-          },
-          {
-            caption: "9. Contrast check",
-            text: "I measured text contrast on the review panel, the screen where people spend the most time. Titles, labels and body text measure 5.4:1 to 20:1, above the WCAG AA minimum of 4.5:1. Two things fall short: placeholder text in inputs measures 3.0:1, and the disabled Reject, Approve and Publish buttons measure 2.0:1. WCAG exempts disabled controls, but they are hard to read. Next, I\u2019d darken the placeholder to pass.",
-            images: []
           }
         ]
       },
@@ -436,11 +431,6 @@ const PROJECTS = [
               { src: "assets/images/pageplucker-ds-3.jpg" },
               { src: "assets/images/pageplucker-ds-4.jpg" }
             ]
-          },
-          {
-            caption: "7. Contrast check",
-            text: "I measured contrast on the Plucker Tool, the screen people use most. Text on white measures 4.5:1 to 21:1 and sidebar text on the purple 8:1 to 12.7:1, all above the WCAG AA minimum of 4.5:1. Two pairs fell short. The white label on the orange buttons (Start Plucking, Pluck more content) and the progress percentage measured 2.3:1, so I changed them to dark labels, which now measure 7.9:1. The selected Google Doc chip, at 4.3:1, is still below the minimum.",
-            images: []
           }
         ]
       },
@@ -661,11 +651,6 @@ const PROJECTS = [
                 "src": "assets/images/vk-s-first.jpg?v=9", "caption": "P2 · A first run for collectors and owners"
               }
             ]
-          },
-          {
-            "caption": "4. Contrast check",
-            "text": "I measured more than a dozen text and control pairs on the redesigned screens, and all of them pass the WCAG AA minimum of 4.5:1. Secondary text on white measures between 5.4:1 and 9.5:1, dark labels on the yellow chips about 7:1, and white on the red Create button 4.7:1, which is the lowest. Replacing rows of icon-only tabs with labelled ones also removed a barrier for anyone who can’t decode icons.",
-            "images": []
           }
         ]
       },
@@ -907,11 +892,6 @@ const PROJECTS = [
                 "src": "assets/images/mibici-v2-account-2.jpg?v=9", "caption": "Help · chat"
               }
             ]
-          },
-          {
-            "caption": "7. Contrast check",
-            "text": "I measured contrast on the second version. The yellow buttons are now fixed. They carry dark text at 10.9:1, up from 1.5:1 with white. Three pairs still fall short of the WCAG AA minimum of 4.5:1. These are white labels on the green buttons (2.5:1), secondary gray text (about 3.8:1) and green text on white (3.9:1). As a next step, I’d darken the green to about #388636, which reaches 4.5:1 against white, and darken the gray text as well.",
-            "images": []
           }
         ]
       },
