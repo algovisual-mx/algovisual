@@ -63,6 +63,8 @@ html {
   --border-strong: rgba(255, 255, 255, 0.22);
   --wave-line: rgba(255, 255, 255, 0.5);
   --shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+  --nav-hover: var(--bg-elev-2);
+  --nav-hover-shadow: none;
   --logo-filter: invert(1);
   /* Arrow cursor: purple with a black outline in dark mode. */
   --cursor-fill: var(--accent);
@@ -80,6 +82,9 @@ html {
   --border-strong: rgba(10, 10, 12, 0.18);
   --wave-line: rgba(10, 10, 12, 0.4);
   --shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  /* Nav hover pill is white in light mode (a soft shadow keeps it visible on white pages). */
+  --nav-hover: #ffffff;
+  --nav-hover-shadow: 0 1px 8px rgba(10, 10, 12, 0.1);
   --logo-filter: none;
   --cursor-fill: var(--fg);
   --cursor-stroke: none;
@@ -97,6 +102,8 @@ html {
     --border-strong: rgba(10, 10, 12, 0.18);
     --wave-line: rgba(10, 10, 12, 0.4);
     --shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    --nav-hover: #ffffff;
+    --nav-hover-shadow: 0 1px 8px rgba(10, 10, 12, 0.1);
     --logo-filter: none;
     --cursor-fill: var(--fg);
     --cursor-stroke: none;
@@ -271,7 +278,8 @@ body[data-page="work"] .nav-wrap {
   transition: background-color var(--dur-fast) var(--ease);
 }
 .nav-logo:hover {
-  background: var(--bg-elev-2);
+  background: var(--nav-hover);
+  box-shadow: var(--nav-hover-shadow);
 }
 .nav-logo:hover .nav-id__role { color: var(--fg); }
 
@@ -322,7 +330,7 @@ body[data-page="work"] .nav-wrap {
   white-space: nowrap;
   transition: color var(--dur-fast) var(--ease), background-color var(--dur-fast) var(--ease);
 }
-.nav-link:hover { color: var(--fg); background: var(--bg-elev-2); }
+.nav-link:hover { color: var(--fg); background: var(--nav-hover); box-shadow: var(--nav-hover-shadow); }
 .nav-link.is-active { color: var(--accent); font-weight: 700; }
 
 .nav-cta {
@@ -369,7 +377,7 @@ body[data-page="work"] .nav-wrap {
   transition: color var(--dur-fast) var(--ease), background-color var(--dur-fast) var(--ease);
   flex-shrink: 0;
 }
-.theme-toggle:hover { color: var(--fg); background: var(--bg-elev-2); }
+.theme-toggle:hover { color: var(--fg); background: var(--nav-hover); box-shadow: var(--nav-hover-shadow); }
 .theme-toggle svg { width: 20px; height: 20px; }
 .theme-toggle .icon-sun { display: none; }
 :root[data-theme="light"] .theme-toggle .icon-moon { display: none; }
