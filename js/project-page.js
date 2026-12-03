@@ -157,10 +157,18 @@
       '<div class="cs-body">' +
       '<ul class="cs-decisions">' +
       d.items.map(function (it) {
-        var alt = it.a && it.chosen !== "a"
-          ? ' <span class="cs-decisions__alt"><em>Not chosen:</em> ' + it.a.label + ". " + (it.a.note || "") + "</span>"
-          : "";
-        return "<li><strong>" + it.title + ".</strong> " + it.why + alt + "</li>";
+        // altText replaces the default "Not chosen: label. note" line when the copy needs its own wording.
+        var alt = it.altText
+          ? ' <span class="cs-decisions__alt">' + it.altText + "</span>"
+          : it.a && it.chosen !== "a"
+            ? ' <span class="cs-decisions__alt"><em>Not chosen:</em> ' + it.a.label + ". " + (it.a.note || "") + "</span>"
+            : "";
+        // A blank line in "why" starts a new paragraph.
+        var parts = it.why.split("\n\n");
+        var why = parts[0] + parts.slice(1).map(function (p) {
+          return ' <span class="cs-decisions__p">' + p + "</span>";
+        }).join("");
+        return "<li><strong>" + it.title + ".</strong> " + why + alt + "</li>";
       }).join("") +
       "</ul>" +
       '<div class="cs-used" style="--n:' + Math.min(withImage.length, 3) + '">' +

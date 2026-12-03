@@ -39,7 +39,7 @@ const PROJECTS = [
     caseStudy: {
       outcome: "One click for a single person was easy. Then we scaled it.",
       summary: {
-        decision: "Three roles, not two: an owner who controls access, an admin who can run almost everything and an editor who does the day-to-day work, inside organizations that contain stores.",
+        decision: "Inside each workspace, which can hold several stores, there are three roles, not two. An owner controls access, an admin can run almost everything, and an editor handles the day-to-day work.",
         outcome: "9 of 10 testers switched stores without trouble. The product is in use by an SEO team, and 80% of its generated descriptions are approved without editing.",
         problem: "Visicart writes SEO titles and meta descriptions for Shopify collections with one click. It began as an internal tool at Captivate, a search marketing agency, and is now being built as a commercial product for e-commerce teams and Shopify-focused agencies. The hard part was deciding who gets access to what.",
         role: "Product & design lead",
@@ -55,10 +55,10 @@ const PROJECTS = [
       problem: {
         heading: "A tool built for one click had to work for a whole team",
         text: [
-          "Visicart began as an internal tool at Captivate, a search marketing agency. It is now being built as a commercial product for e-commerce teams and Shopify-focused agencies. The team was one designer, two developers and the agency owner.",
+          "Visicart began as an internal tool at Captivate, a search marketing agency. It’s now being built as a commercial product for e-commerce teams and Shopify-focused agencies. The team was one designer, two developers and the agency owner.",
           "Visicart connects to a Shopify store, syncs its collections and uses AI to write an SEO title and meta description for each one. A person adds keywords, picks a tone and length, checks the result against a Google preview, and publishes it back to the store.",
-          "It started simple: one click and every collection in a Shopify store got its SEO description. Then we decided it had to work for teams, and that's where the problem started.",
-          "A team needs an owner, people with different roles, and sometimes several stores or organizations at once. The hard part wasn't the dashboard layout. It was deciding who gets access to what, and how far that access goes in each store."
+          "It started simple. One click, and every collection in a Shopify store got its SEO description. Then we decided it had to work for teams, and that’s when things got complicated.",
+          "A team needs an owner, people with different roles, and sometimes several stores or organizations at once. The hard part was deciding who gets access to what, and how far that access goes in each store."
         ]
       },
       role: {
@@ -66,8 +66,8 @@ const PROJECTS = [
         scope: [
           { label: "Team research", text: "Talked with the SEO team about how they work before drawing the first screen." },
                   { label: "Sign-up and login", text: "Email and code sign-up, login with a password or a code, and Google sign-in." },
-          { label: "Organization setup", text: "A guided start: name the organization, connect a Shopify store and invite the team." },
-          { label: "AI connection", text: "Bring your own AI provider: choose it, add the API key, verify it and switch later." },
+          { label: "Organization setup", text: "A guided start where you name the organization, connect a Shopify store and invite the team." },
+          { label: "AI connection", text: "Bring your own AI provider. Choose one, add the API key, verify it and switch whenever you want." },
           { label: "Dashboard and collections", text: "Store stats, the collections table with status filters, and bulk actions with progress states." },
           { label: "Review panel", text: "Keywords, tone and length, the generated text and a Google preview, ending in reject, approve or publish." },
           { label: "Teams and settings", text: "Roles, per-store access, invites, brand voice, organization settings and notifications." },
@@ -88,8 +88,8 @@ const PROJECTS = [
         heading: "One clear structure, and access you can read at a glance",
         items: [
           {
-            title: "Organizations contain stores, stores contain people",
-            why: "After reviewing how Slack and Asana organize teams, three levels let one owner run several stores and organizations without mixing them up. The cost was one more setup step for new owners.",
+            title: "Workspaces contain stores, and stores contain people",
+            why: "After looking at how Slack and Asana organize teams, we went with three levels so one owner can run several stores and workspaces without mixing them up. The trade-off was one more setup step for new owners.",
             chosen: "b",
             a: {
               label: "Each store on its own",
@@ -105,8 +105,9 @@ const PROJECTS = [
             }
           },
           {
-            title: "Show access by person, not buried in each store",
-            why: "The owner sees everything one person can do in a single view, instead of opening every store to find out.",
+            title: "Show access by person",
+            why: "The owner can see everything one person can do in a single view.",
+            altText: "What we didn’t choose was keeping permissions inside each store’s settings. It’s complete, but you have to open every store to get the full picture.",
             chosen: "b",
             a: {
               label: "Permissions inside each store's settings",
@@ -136,7 +137,7 @@ const PROJECTS = [
           },
           {
             title: "Three roles, not two",
-            why: "I talked with the SEO team before drawing anything. Their work fell into three jobs: the day-to-day work, running almost everything, and deciding who has access to what. So the roles are three: an owner, who controls access to every organization, store and person; an admin, who can run almost everything; and an editor, the operational role, who does the daily work. A two-level model would have squeezed two of those jobs into one role. A person's role is set store by store.",
+            why: "I talked with the SEO team before drawing anything, and their work fell into three jobs. There was the day-to-day work, running almost everything, and deciding who has access to what.\n\nThat’s why there are three roles. An owner controls access to every organization, store and person. An admin can run almost everything. An editor is the operational role and handles the daily work. A two-level model would have squeezed two of those jobs into one role. Each person’s role is set store by store.",
             chosen: "b",
             a: {
               label: "Two levels",
@@ -221,7 +222,7 @@ const PROJECTS = [
                 { action: "Publish texts", allow: [true, true, false] }
               ],
               note: "Editors send what they generate for approval; an owner or admin approves or rejects it and publishes it.",
-              edge: "<strong>Edge case, the owner leaving:</strong> an organization exists as long as it has an owner, so it can\u2019t be left without one. To leave, the owner cancels the account, which deletes it."
+              edge: "<strong>An edge case is the owner leaving.</strong> An organization only exists as long as it has an owner, so it can never be left without one. To leave, the owner has to cancel the account, which deletes the organization."
             },
             stack: true,
             images: [
@@ -271,7 +272,7 @@ const PROJECTS = [
         heading: "Decide who sees what before designing any screen",
         items: [
           "I'd map access with the stakeholder before the first screen, because that structure shaped every page after it.",
-          "Showing wireframes to the team caught a real problem: they got lost with store navigation in the sidebar, so it moved to the top bar. I'd start those reviews earlier, with the access view, because that's where confusion shows up first."
+          "Showing the wireframes to the team caught a real problem. They got lost with the store navigation in the sidebar, so we moved it to the top bar. Next time I’d start those reviews earlier, beginning with the access view, because that’s where confusion shows up first."
         ]
       }
     }
@@ -289,7 +290,7 @@ const PROJECTS = [
     tools: [
       "Figma"
     ],
-    card: { role: "Product & design lead", type: "Content-extraction tool for SEO teams", result: "Replacing manual scraping with a workflow an SEO team actually uses" },
+    card: { role: "Product & design lead", type: "Content-extraction tool for SEO teams", result: "Replacing manual scraping with a workflow built for the SEO team" },
     excerpt: "A content-extraction tool that spares SEO teams the copy and paste of pulling a whole site into documents.",
     showcase: "assets/images/pageplucker_case_cover.png?v=2",
     previewVideo: "assets/videos/Thumb_pageplucker.mp4", // looping muted preview shown in the home card instead of the image
@@ -298,9 +299,9 @@ const PROJECTS = [
     caseStudy: {
       outcome: "Hundreds of pages, extracted and organized without copy and paste.",
       summary: {
-        decision: "Design what comes out before how it goes in: project, folder and page everywhere, so hundreds of documents stay findable.",
+        decision: "Design what comes out before how it goes in. Every output follows the same project, folder and page structure, so hundreds of documents stay easy to find.",
         outcome: "10 of 10 people who tested it knew how to use it. In a stopwatch test on 3 links, a page took about an hour by hand and about 90 seconds in Page Plucker. An SEO team now extracts 1,200+ documents a day with it.",
-        problem: "Page Plucker extracts the pages of a website into cloud documents, text files, PDFs and image folders. It began as an internal tool at Captivate, a search marketing agency, and is now being built as a commercial product for SEO, content-generation and content-analysis teams and agencies that work with large, complex sites. The real design challenge was not the extraction, it was how to organize and show everything that comes out.",
+        problem: "Page Plucker extracts the pages of a website into cloud documents, text files, PDFs and image folders. It began as an internal tool at Captivate, a search marketing agency, and is now being built as a commercial product for SEO, content-generation and content-analysis teams and agencies that work with large, complex sites. Most of the design work went into organizing and presenting everything the extraction produces.",
         role: "Product & design lead",
         scope: "Workflows, design system and the full product · 6 months · with the agency owner and two developers",
         team: "Product & design lead, with 2 developers and the agency owner",
@@ -315,8 +316,8 @@ const PROJECTS = [
         heading: "One page produces a pile of files. Hundreds of pages bury you.",
         text: [
           "Page Plucker began as an internal tool at Captivate, a search marketing agency, and is being built as a commercial product for SEO and content teams and agencies that work with large, complex sites. The team was one designer, two developers and the agency owner.",
-          "Before this tool there was no tool. To get a page into a document, someone opened it, copied the text, pasted it into a doc and then downloaded each image, one at a time. Timed on 3 links, that took about an hour per page.",
-          "Extracting a page is easy to describe. What comes out is the hard part: for every page there is a Google Doc, a Word file, a text file, several PDFs and often dozens of images. Multiply that by hundreds of pages and several projects, and the output becomes the product.",
+          "Before Page Plucker, everything was done by hand. To get a page into a document, someone opened it, copied the text, pasted it into a doc and then downloaded each image one at a time. When we timed it on 3 links, it took about an hour per page.",
+          "Extracting a page is easy to describe. What comes out is the hard part. Every page produces a Google Doc, a Word file, a text file, several PDFs and often dozens of images. Multiply that by hundreds of pages and several projects, and the output becomes the product.",
           "The challenge was deciding how all of it is stored, named and shown, so anyone can find a file in seconds and a team can work in the same space without stepping on each other."
         ]
       },
@@ -383,7 +384,7 @@ const PROJECTS = [
         items: [
           {
             caption: "1. The whole journey, from sign-in to a file in the right folder",
-            text: "Before drawing any screen I mapped the flow with the stakeholders: sign in, set up the extraction, watch it run, review the results, and browse and organize them later. Team management sits apart, for the people who run the workspace.",
+            text: "Before drawing any screen, I mapped the flow with the stakeholders. Users sign in, set up the extraction, watch it run, review the results, and later browse and organize them. Team management sits in a separate area for the people who run the workspace.",
             stack: true,
             images: [
               { src: "assets/images/pageplucker-flow.jpg?v=3" }
@@ -391,7 +392,7 @@ const PROJECTS = [
           },
           {
             caption: "2. Setting up an extraction",
-            text: "The Plucker Tool puts three numbered steps on a single screen. The person picks or creates the project and folder where the files will live, pastes any number of URLs, one per line, and chooses what to extract: text as a Google Doc, a Word file or a TXT, images and PDFs. A progress screen shows what the engine is doing, and when it finishes the results appear right away.",
+            text: "The Plucker Tool puts three numbered steps on a single screen. The user picks or creates the project and folder where the files will live, pastes any number of URLs (one per line), and chooses what to extract. The options are text as a Google Doc, a Word file or a TXT, plus images and PDFs. A progress screen shows what the engine is doing, and the results appear as soon as it finishes.",
             images: [
               { src: "assets/images/pageplucker-s-plucker.jpg?v=2" },
               { src: "assets/images/pageplucker-s-progress.jpg?v=2" },
@@ -400,7 +401,7 @@ const PROJECTS = [
           },
           {
             caption: "3. A file structure that mirrors the work",
-            text: "Every page belongs to a folder and every folder belongs to a project. That path is the backbone of the product: the sidebar opens projects and folders in place, every row shows its path, and breadcrumbs and permissions use the same levels. Each page keeps all its files together: the Google Doc, the Word and text versions, the PDFs and the images.",
+            text: "Every page belongs to a folder, and every folder belongs to a project. That path is the backbone of the product. The sidebar opens projects and folders in place, every row shows its path, and breadcrumbs and permissions use the same levels. Each page keeps all its files together, including the Google Doc, the Word and text versions, the PDFs and the images.",
             stack: true,
             images: [
               { src: "assets/images/pageplucker-structure.jpg?v=2" },
@@ -409,7 +410,7 @@ const PROJECTS = [
           },
           {
             caption: "4. Browsing hundreds of documents",
-            text: "My Projects opens with the numbers that matter, then the projects, the most recent folders and the latest plucked documents. Documents can be shown as a list or a grid, sorted, selected in bulk and downloaded together. Each one carries badges for its Google Doc, Word and text versions, and counts for its PDFs and images. A format that wasn’t extracted looks disabled, and a page that is still empty offers a Pluck action instead.",
+            text: "My Projects opens with a summary of the key numbers, then the projects, the most recent folders and the latest plucked documents. Documents can be shown as a list or a grid, sorted, selected in bulk and downloaded together. Each one carries badges for its Google Doc, Word and text versions, plus counts for its PDFs and images. A format that wasn’t extracted appears disabled, and a page that’s still empty shows a Pluck action.",
             images: [
               { src: "assets/images/pageplucker-s-projects-list.jpg" },
               { src: "assets/images/pageplucker-s-projects-grid.jpg" },
@@ -418,7 +419,7 @@ const PROJECTS = [
           },
           {
             caption: "5. Teams, roles and permissions",
-            text: "The Team Manager lists everyone with a role (owner, admin or member), a status and the projects they can reach. A panel of toggles sets what each person can do: create projects, delete projects, invite users and edit content. The activity view totals extractions, items and storage, and logs every extraction by user, project and URL.",
+            text: "The Team Manager lists everyone with a role (owner, admin or member), a status and the projects they can reach. A panel of toggles sets what each person can do, such as creating or deleting projects, inviting users and editing content. The activity view totals extractions, items and storage, and logs every extraction by user, project and URL.",
             images: [
               { src: "assets/images/pageplucker-s-team-users.jpg" },
               { src: "assets/images/pageplucker-s-team-perms.jpg" },
@@ -427,9 +428,9 @@ const PROJECTS = [
           },
           {
             caption: "6. A design system built for the product",
-            text: "Before the screens multiplied I built the component library: logo and icons, a purple base with an orange accent for actions, Montserrat and Red Hat Display for type, and components for navigation, document rows and cards, badges, buttons, inputs, progress and toasts. They come with their states (complete, incomplete, hover, disabled), list and grid variants, and mobile versions. Developers built from it, and new screens were assembled instead of drawn. The document card, for example, is one component with a status property: default, hover and list, built with auto-layout.",
+            text: "Before the screens multiplied, I built the component library. It includes the logo and icons, a purple base with an orange accent for actions, Montserrat and Red Hat Display for type, and components for navigation, document rows and cards, badges, buttons, inputs, progress and toasts. Each component comes with its states (complete, incomplete, hover, disabled), list and grid variants, and a mobile version. Developers built from it, and new screens could be put together from existing pieces. The document card, for example, is a single auto-layout component with a status property for default, hover and list.",
             images: [
-              { src: "assets/images/pageplucker-component.jpg", alt: "The document card component in Figma: default, hover and list variants, with the auto-layout, spacing and text style it is built with." },
+              { src: "assets/images/pageplucker-component.jpg", alt: "The document card component in Figma, showing its default, hover and list variants along with its auto-layout, spacing and text styles." },
               { src: "assets/images/pageplucker-ds-1.jpg" },
               { src: "assets/images/pageplucker-ds-2.jpg" },
               { src: "assets/images/pageplucker-ds-3.jpg" },
@@ -453,7 +454,7 @@ const PROJECTS = [
           },
           {
             "value": "60 → 1.5 min",
-            "label": "average per page in a stopwatch test on 3 links: about an hour by hand, about 90 seconds with one click in Page Plucker."
+            "label": "average time per page in a stopwatch test on 3 links. It took about an hour by hand and about 90 seconds with one click in Page Plucker."
           },
           {
             "value": "1,200+",
@@ -492,7 +493,7 @@ const PROJECTS = [
     "card": {
       "role": "Product designer",
       "type": "Social app for record collectors",
-      "result": "Turning research insights into frictionless discovery for record collectors"
+      "result": "Redesigning how record collectors browse and discover new music"
     },
     "excerpt": "A social app for record collectors, with its navigation rebuilt from audience research.",
     "previewVideo": "assets/videos/Thumb_vinylmapper.mp4",
@@ -504,7 +505,7 @@ const PROJECTS = [
       "summary": {
         "decision": "Make the map the front door and keep Create one tap away: finding stores is the one main thing, everything else is secondary.",
         "outcome": "8 of 10 interviewees could not find the map or the blogs menu in the original app. All 10 did in the redesigned prototype (directional). The redesign launches next.",
-        "problem": "VinylMapper is a startup’s social app where record collectors find stores, follow them, review them and share what they find. The team handed it to me as a first build, made quickly before any research: it had no flows, no shared style and little coherence between screens. I ran 10 interviews across five audience groups, built the flows and a new system from that research, and rebuilt the app around it.",
+        "problem": "VinylMapper is a startup’s social app where record collectors find stores, follow them, review them and share what they find. The team handed it to me as a first build, made quickly before any research. It had no flows, no shared style and little coherence between screens. I ran 10 interviews across five audience groups, used that research to build the flows and a new design system, and rebuilt the app around it.",
         "role": "Product designer",
         "scope": "Research, flows, navigation, design system and interface · 2025–2026",
         "team": "Product designer, with 1 developer",
@@ -518,10 +519,10 @@ const PROJECTS = [
       "problem": {
         "heading": "A first build with no flows, no style and no research",
         "text": [
-          "VinylMapper is a startup’s app for record collectors: they find stores on a map, follow them, review them, check in and share what they find, and store owners claim and manage their listing.",
-          "The team handed it to me as a first build, made quickly before any research: it had no flows, no shared style and little coherence between screens. It had not been tested with users, and its navigation had grown screen by screen: five equal tabs, three icon-only tab sets and a More menu with eleven tiles.",
-          "I started with research: 10 interviews across five audience groups on the original prototype, veteran store owners, newer store owners, crate diggers, traveling collectors and release chasers. Only one of the five groups would have used it as it was. The others said Maybe or No, for reasons that pointed to the same few problems.",
-          "The goal became to act on those problems in order of impact: pick a front door, use the data the app already collects, give owners a reason to stay, earn their trust and stop making people learn the app by tapping."
+          "VinylMapper is a startup’s app for record collectors. They can find stores on a map, follow them, review them, check in and share what they find. Store owners can claim and manage their listings.",
+          "The team handed it to me as a first build, made quickly before any research. It had no flows, no shared style and little coherence between screens. It hadn’t been tested with users, and its navigation had grown one screen at a time, ending up with five equal tabs, three icon-only tab sets and a More menu with eleven tiles.",
+          "I started with research. I ran 10 interviews about the original prototype across five audience groups, covering veteran store owners, newer store owners, crate diggers, traveling collectors and release chasers. Only one of the five groups would have used it as it was. The others said Maybe or No, and their reasons pointed to the same few problems.",
+          "The goal became to tackle those problems in order of impact. That meant picking a front door, using the data the app already collects, giving owners a reason to stay, earning their trust, and no longer making people learn the app by tapping around."
         ],
         "image": {
           "src": "assets/images/vm-map-before.jpg",
@@ -529,7 +530,7 @@ const PROJECTS = [
         }
       },
       "role": {
-        "text": "The startup handed me an early build of the app. I ran the research, built the flows and the new system, and redesigned the product around what the research showed, from the navigation to the owner tools. VinylMapper is its own startup and the app’s owner made the product decisions, so my job was to bring the research to those decisions, working with one developer.",
+        "text": "The startup handed me an early build of the app. I ran the research, built the flows and the new design system, and redesigned the product around what the research showed. That included the navigation, the owner tools and everything in between. VinylMapper is its own startup and the app’s owner made the product decisions, so my job was to bring the research into those decisions while working with one developer.",
         "scope": [
           {
             "label": "Group research",
@@ -558,7 +559,7 @@ const PROJECTS = [
         "items": [
           {
             "title": "Make the map the front door, and keep Create one tap away",
-            "why": "Collector groups came for Find and owner groups came to post. Meanwhile the most useful content, guides, collectables and claiming a store, sat in More. The bar is now Map, Feed, Create, Messages and Profile: the map opens after login, Create works from any screen, city guides appear on the map for whatever city you browse, and More is gone, replaced by Settings behind the profile gear.",
+            "why": "Collector groups came to find stores, and owner groups came to post. Meanwhile, the most useful content (guides, collectables and claiming a store) was hidden in More. The bar is now Map, Feed, Create, Messages and Profile. The map opens after login, Create works from any screen, and city guides appear on the map for whatever city you browse. More is gone, and Settings now lives behind the gear icon on the profile.",
             "chosen": "b",
             "a": {
               "label": "Social Home as the front door",
@@ -605,7 +606,7 @@ const PROJECTS = [
         "items": [
           {
             "caption": "1. Before and after",
-            "text": "In the original app the home screen was a feed, the map sat behind the second tab, and City Guides and Vinyl Buzz were inside More. In the sessions, 8 of 10 people could not find the map or the blogs menu. The redesign opens on the map, keeps Create one tap away from every screen and shows the city guide on the map itself.",
+            "text": "In the original app, the home screen was a feed, the map was tucked behind the second tab, and City Guides and Vinyl Buzz were buried inside More. In the sessions, 8 of 10 people couldn’t find the map or the blogs menu. The redesign opens on the map, keeps Create one tap away from every screen and shows the city guide on the map itself.",
             "stack": true,
             "images": [
               {
@@ -616,7 +617,7 @@ const PROJECTS = [
           },
           {
             "caption": "2. Five audience groups, one list of findings",
-            "text": "I ran 10 interviews across five audience groups: veteran store owners, newer store owners with a bar, crate diggers and DJs, collectors who travel, and release chasers with a collection on Discogs. Each group walked through the original prototype and gave a verdict. Seven findings came out of it, from having no main job to small details like mixed units. I ranked them from P0 to P2, and every change in the redesign points back to one of them.",
+            "text": "I ran 10 interviews across five audience groups. They were veteran store owners, newer store owners with a bar, crate diggers and DJs, collectors who travel, and release chasers with a collection on Discogs. Each group walked through the original prototype and gave a verdict. That produced seven findings, ranging in size. The biggest was that the app had no main job, and the smallest included details like mixed units. I ranked them from P0 to P2, and every change in the redesign points back to one of them.",
             "images": [
               {
                 "src": "assets/images/vk-panel.jpg?v=5"
@@ -663,7 +664,7 @@ const PROJECTS = [
           },
           {
             "caption": "4. Contrast check",
-            "text": "I measured more than a dozen text and control pairs on the redesigned screens. All clear the WCAG AA minimum of 4.5:1: secondary text on white measures 5.4:1 to 9.5:1, dark labels on the yellow chips about 7:1, and white on the red Create button 4.7:1, the lowest. Replacing rows of icon-only tabs with labelled ones also removed a barrier for anyone who can’t decode icons.",
+            "text": "I measured more than a dozen text and control pairs on the redesigned screens, and all of them pass the WCAG AA minimum of 4.5:1. Secondary text on white measures between 5.4:1 and 9.5:1, dark labels on the yellow chips about 7:1, and white on the red Create button 4.7:1, which is the lowest. Replacing rows of icon-only tabs with labelled ones also removed a barrier for anyone who can’t decode icons.",
             "images": []
           }
         ]
@@ -698,7 +699,7 @@ const PROJECTS = [
           "We assumed the More menu and the blogs did not matter. In the sessions they turned out to hold information people needed, so they stayed and got clearer labels.",
           "People look for specific records as well as for stores, so search had to find the records a store has.",
           "The cheapest high-value fix was already in the data. Genres, formats and buy-sell-trade were collected and never used.",
-          "Owners judge a platform on control and proof. Replies, numbers and a clear answer to who owns the app mattered more to them than any visual change.",
+          "Owners judge a platform on control and proof. Being able to reply, seeing real numbers and knowing who owns the app counted for more with them than any visual change.",
           "In a niche, vocabulary is part of the interface. A word like “repress” already means something to collectors."
         ]
       }
@@ -722,7 +723,7 @@ const PROJECTS = [
       "type": "Reform proposal for the MiBici app",
       "result": "Redesigning a station to station bike share app around real user needs"
     },
-    "excerpt": "A reform proposal for the official MiBici app, made for the GDL en Bici collective: research, a redesign and 19 screens.",
+    "excerpt": "A reform proposal for the official MiBici app, made for the GDL en Bici collective. It includes research, a redesign and 19 screens.",
     "previewVideo": "assets/videos/Thumb_mibici.mp4?v=2",
     "showcase": "assets/images/mibici_case_cover.png?v=4",
     "cover": "assets/images/mibici-header.jpg?v=4",
@@ -732,7 +733,7 @@ const PROJECTS = [
       "summary": {
         "decision": "Show prices and payment before the first ride, let the dock confirm the return, and explain every uncertain moment while riding.",
         "outcome": "30 riders tested the prototype and 80% preferred it to the current app. It was presented but not adopted in the official app.",
-        "problem": "GDL en Bici, a Guadalajara cycling collective, asked me to research, redesign and present a reform proposal for the official MiBici app, as a social proposal to improve the experience of the people who use it. I studied the app, redesigned it and interviewed 30 riders about the first version. Their objections shaped a second version of 19 screens.",
+        "problem": "GDL en Bici, a Guadalajara cycling collective, asked me to research, redesign and present a reform proposal for the official MiBici app as a social proposal to improve the experience of the people who use it. I studied the app, redesigned it and interviewed 30 riders about the first version. Their objections led to a second version of 19 screens.",
         "role": "Sole designer",
         "scope": "Research, redesign, 30 rider interviews and 19 screens · 2025–2026",
         "team": "Sole designer, for GDL en Bici",
@@ -746,9 +747,9 @@ const PROJECTS = [
       "problem": {
         "heading": "The bikes work. The app makes people doubt the service.",
         "text": [
-          "MiBici is Guadalajara’s public bike system: you take a bike at one station, ride across town and leave it at another. It is practical, affordable and sustainable. The app is where it breaks. A failed unlock, a payment that doesn’t go through and that nagging worry when returning a bike (did it lock, or will I be charged extra?) wear down trust in the service.",
+          "MiBici is Guadalajara’s public bike system. You take a bike at one station, ride across town and leave it at another. It’s practical, affordable and sustainable. The app is where it breaks down. A failed unlock, a payment that doesn’t go through and that nagging worry when returning a bike (did it lock, or will I be charged extra?) wear down trust in the service.",
           "GDL en Bici, a cycling collective in Guadalajara, asked me to research the app, redesign it and present a reform proposal for the official app. It is a social proposal to improve the experience of the people who use it.",
-          "I started from my own use of the app and more than 20 store reviews, then designed a first version. To check it, I interviewed 30 riders of different ages, jobs and needs and walked each of them through it. The result: 5 would use the app, 15 maybe and 10 would not. They liked the look. Prices, payment and the return step made them distrust it.",
+          "I started from my own use of the app and more than 20 app store reviews, then designed a first version. To test it, I interviewed 30 riders of different ages, jobs and needs, and walked each of them through it. In the end, 5 said they would use the app, 15 said maybe and 10 said they wouldn’t. They liked the look, but prices, payment and the return step made them distrust it.",
           "The goal of the second version was to fix what made them doubt, in order of severity."
         ],
         "image": {
@@ -757,7 +758,7 @@ const PROJECTS = [
         }
       },
       "role": {
-        "text": "I did every part of it: I used the app in real situations, read its reviews, designed a first version, interviewed 30 riders, ranked what it found and designed the second version in Figma. I was the only designer, and evidence from riders, not opinion, decided what changed.",
+        "text": "I did every part of it. I used the app in real situations, read its reviews, designed a first version, interviewed 30 riders, ranked what came out of those interviews and designed the second version in Figma. I was the only designer, and every change was backed by what riders told me.",
         "limits": [
           {
             "label": "Scope",
@@ -843,7 +844,7 @@ const PROJECTS = [
         "items": [
           {
             "caption": "1. A first redesign from real use",
-            "text": "I used the app in different situations and read more than 20 App Store and Google Play reviews. The same things kept coming up: the app is slow and unintuitive, it isn’t clear how to start a trip, bike and dock availability is confusing, and some riders open Google Maps instead because it is faster. The first version answered with a live map on the home screen, a floating New trip button that opens the scanner, and explicit timer and return screens.",
+            "text": "I used the app in different situations and read more than 20 App Store and Google Play reviews. The same complaints kept coming up. The app felt slow and unintuitive, it wasn’t clear how to start a trip, bike and dock availability was confusing, and some riders opened Google Maps instead because it was faster. The first version responded with a live map on the home screen, a floating New trip button that opens the scanner, and dedicated timer and return screens.",
             "images": [
               {
                 "src": "assets/images/mibici-s-current.jpg"
@@ -909,7 +910,7 @@ const PROJECTS = [
           },
           {
             "caption": "7. Contrast check",
-            "text": "I measured contrast on the second version. One thing is fixed: the yellow buttons now carry dark text at 10.9:1, where white measured 1.5:1. Three still fall short of the WCAG AA minimum of 4.5:1: white labels on the green buttons (2.5:1), secondary gray text (about 3.8:1) and green text on white (3.9:1). Next, I’d darken the green to about #388636, which gives 4.5:1 with white, and the gray text.",
+            "text": "I measured contrast on the second version. The yellow buttons are now fixed. They carry dark text at 10.9:1, up from 1.5:1 with white. Three pairs still fall short of the WCAG AA minimum of 4.5:1. These are white labels on the green buttons (2.5:1), secondary gray text (about 3.8:1) and green text on white (3.9:1). As a next step, I’d darken the green to about #388636, which reaches 4.5:1 against white, and darken the gray text as well.",
             "images": []
           }
         ]
