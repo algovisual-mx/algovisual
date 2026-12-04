@@ -20,8 +20,8 @@
 }
 
 .about-title {
-  /* A full sentence rather than a short title, so a notch smaller. */
-  font-size: clamp(1.8rem, 3.6vw, 2.6rem);
+  /* A full sentence rather than a short title, so smaller than a regular heading. */
+  font-size: clamp(1.5rem, 2.9vw, 2.1rem);
   margin-top: 14px;
 }
 
@@ -35,20 +35,6 @@
 
 .about-lede--next { margin-top: 1em; }
 
-.about-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 28px;
-}
-
-.about-tag {
-  padding: 0.5em 1em;
-  font-size: 0.78rem;
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius-pill);
-  color: var(--fg-muted);
-}
 
 .about-portrait {
   position: relative;
