@@ -165,15 +165,11 @@
 
 .exp-date {
   justify-self: start;
-  padding: 0.5em 1.1em;
   font-family: var(--font-heading);
   font-size: 0.8rem;
   letter-spacing: 0.04em;
   white-space: nowrap;
   color: var(--accent);
-  background: var(--bg-elev-2);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-pill);
 }
 
 .exp-title { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
